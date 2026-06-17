@@ -1,0 +1,38 @@
+RECURSION
+factorial
+reverse the string
+reverse the array
+fibonacci
+sum of numbers
+check if string is palindrome
+remove character from the string
+sum of digits
+remove vowels from the string
+odd numbers sum and even numbers to 0
+find max from the arr
+remove the duplicates
+flat the array
+
+
+LINKEDLIST
+append
+prepend
+print
+delete a node by value
+search by value
+delete node by pos
+remove the middle element
+insert value at specific position
+reverse the LINKEDLIST
+palindrome checking
+remove odd numbers from the LINKEDLIST
+remove even from the LINKEDLIST
+remove duplicates
+merge
+
+
+
+SEARCH 
+linearch search
+binary search
+binary using recursion 

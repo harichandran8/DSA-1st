@@ -1,0 +1,75 @@
+📅 3-Day DSA Learning Plan (Friday → Sunday)
+
+🔹 Friday (Today) – Fundamentals
+Goal → Build foundation (DSA basics, memory, complexity, asymptotic analysis)
+What is DSA? (Already covered)
+Quick 10 min revision.
+
+Memory Allocation & Memory Leak (30 min)
+Stack vs Heap
+Example of memory leak in JS
+
+Complexity Analysis (1 hr)
+Time vs Space Complexity
+Practice small examples (loops, nested loops).
+
+Asymptotic Analysis (Big-O) (1 hr)
+O(1), O(n), O(n²), O(log n), O(n log n).
+Compare examples side by side.
+
+Recursion (1.5 hr)
+Concept of function calling itself.
+Examples: factorial, Fibonacci, reverse a string.
+👉 By end of today: You’ll be crystal clear on complexity & efficiency.
+
+
+
+
+
+
+
+🔹 Saturday – Core Building Blocks
+Goal → Learn recursion, searching, strings, arrays.
+
+Searching (1.5 hr)
+Linear Search (O(n))
+Binary Search (O(log n))
+Practice both with small arrays.
+
+String Basics (1.5 hr)
+Operations (length, slice, substring, replace, split, join).
+Example: Replace each alphabet with n-th alphabet (practice problem).
+
+Arrays (1 hr)
+Basics (insert, delete, traverse).
+Simple problems (sum of elements, reverse array).
+ By end of Saturday: You’ll be able to handle recursion, searching, arrays, and string problems.
+
+
+
+
+
+
+🔹 Sunday – Linked List & Practice
+
+Goal → Learn linked lists and practice problems.
+Linked List Basics (1 hr)
+Singly Linked List structure
+Doubly Linked List
+
+Linked List Operations (2 hr)
+Convert array → linked list
+Add node (beginning, end)
+Delete node with value
+Insert node after/before x
+Print list (forward & reverse)
+
+Linked List Practice (1.5 hr)
+Remove duplicates from sorted linked list
+Traverse & print
+
+Final Revision (1.5 hr)
+Quick notes recap: memory, complexity, asymptotic, recursion, searching, arrays, strings, linked list.
+Try 2–3 mixed problems from all topics.
+
+👉 By end of Sunday: You’ll have 
